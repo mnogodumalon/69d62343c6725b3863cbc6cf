@@ -1,0 +1,9 @@
+- Personal (personal): personalnummer[string/text], vorname[string/text], nachname[string/text], dienstgrad[lookup/select], einheit[string/text], telefon[string/tel], email[string/email]
+- Ausrüstungskatalog (ausruestungskatalog): bezeichnung[string/text], kategorie[lookup/select], hersteller[string/text], masseinheit[lookup/radio], beschreibung[string/textarea], bild[file]
+- Ausrüstungsbestand (ausruestungsbestand): seriennummer[string/text], ausruestungstyp[applookup/select], zustand[lookup/radio], anschaffungsdatum[date/date], standort[string/text], bemerkungen_bestand[string/textarea]
+  → ausruestungstyp links to app_id 69d6231a58e8b5cd4868d841
+- Ausgabe & Rückgabe (ausgabe_&_rueckgabe): soldat[applookup/select], ausruestungsgegenstand[applookup/select], ausgabedatum[date/date], zustand_ausgabe[lookup/radio], rueckgabedatum[date/date], zustand_rueckgabe[lookup/radio], bemerkungen_ausgabe[string/textarea]
+  → soldat links to app_id 69d623131fe81871652d3e49
+  → ausruestungsgegenstand links to app_id 69d6231bf27e8b9ac0ed9d80
+- Wartung & Inspektion (wartung_&_inspektion): gegenstand[applookup/select], wartungsdatum[date/date], wartungsart[lookup/select], techniker_vorname[string/text], techniker_nachname[string/text], ergebnis[lookup/radio], naechster_wartungstermin[date/date], bemerkungen_wartung[string/textarea]
+  → gegenstand links to app_id 69d6231bf27e8b9ac0ed9d80
